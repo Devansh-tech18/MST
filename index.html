@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Devansh Singh</h1>
+<p>Full Stack Developer</p>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am a Computer Science student passionate about web development and AI projects.</p>
+
+<a href="resume.pdf" class="btn">Download Resume</a>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skill-box">
+<p>HTML</p>
+<p>CSS</p>
+<p>JavaScript</p>
+<p>Node.js</p>
+<p>MongoDB</p>
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project">
+<h3>Women Safety App</h3>
+<p>An AI-based safety application for emergency alerts.</p>
+<button onclick="showDetails('project1')">Details</button>
+<p id="project1" class="hidden">Uses GPS tracking and alert system.</p>
+</div>
+
+<div class="project">
+<h3>Car Parking System</h3>
+<p>Smart parking system using sensors.</p>
+<button onclick="showDetails('project2')">Details</button>
+<p id="project2" class="hidden">Uses IR sensors to detect vehicle entry.</p>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+
+<p>Email: devansh@email.com</p>
+<p>LinkedIn: linkedin.com/devansh</p>
+
+</section>
+
+<footer>
+<p>© 2026 Devansh Singh</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
