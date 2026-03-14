@@ -1,0 +1,63 @@
+body{
+font-family: Arial;
+margin:0;
+padding:0;
+}
+
+header{
+background:#333;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+section{
+padding:40px;
+text-align:center;
+}
+
+.skill-box{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.project{
+border:1px solid #ddd;
+padding:20px;
+margin:10px;
+}
+
+.btn{
+background:#007BFF;
+color:white;
+padding:10px 20px;
+text-decoration:none;
+border-radius:5px;
+}
+
+.hidden{
+display:none;
+}
+
+/* Responsive Design */
+
+@media (max-width:768px){
+
+.skill-box{
+flex-direction:column;
+}
+
+nav{
+display:flex;
+flex-direction:column;
+}
+
+}
